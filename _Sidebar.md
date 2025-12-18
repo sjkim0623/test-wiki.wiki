@@ -1,6 +1,6 @@
 ## 📘 Project Wiki
 
-- Home
+- [Home](Home)
 - Getting Started
   - Installation
   - Configuration
